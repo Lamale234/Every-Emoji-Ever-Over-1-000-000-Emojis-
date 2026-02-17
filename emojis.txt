@@ -3761,3 +3761,279 @@ Extras
 🏻 🏼 🏽 🏾 🏿 ♀️ ♂️ ⚕ 🦲 🦱 🦰 🦳
 Zero Width Joiner (Click to Copy) ‍
 Variation Selector-16 (Click to Copy) ️
+🌢
+Black Droplet
+🌣
+White Sun
+🎔
+Heart with Tip On the Left
+🎕
+Bouquet of Flowers
+🎘
+Musical Keyboard with Jacks
+🎜
+Beamed Ascending Musical Notes
+🎝
+Beamed Descending Musical Notes
+🏱
+White Pennant
+🏲
+Black Pennant
+🏶
+Black Rosette
+📾
+Portable Stereo
+🔾
+Lower Right Shadowed White Circle
+🔿
+Upper Right Shadowed White Circle
+🕄
+Notched Right Semicircle with Three Dots
+🕅
+Symbol for Marks Chapter
+🕆
+White Latin Cross
+🕇
+Heavy Latin Cross
+🕈
+Celtic Cross
+🕨
+Right Speaker
+🕩
+Right Speaker with One Sound Wave
+🕪
+Right Speaker with Three Sound Waves
+🕫
+Bullhorn
+🕬
+Bullhorn with Sound Waves
+🕭
+Ringing Bell
+🕮
+Book
+🕱
+Black Skull and Crossbones
+🕲
+No Piracy
+🕻
+Left Hand Telephone Receiver
+🕼
+Telephone Receiver with Page
+🕽
+Right Hand Telephone Receiver
+🕾
+White Touchtone Telephone
+🕿
+Black Touchtone Telephone
+🖀
+Telephone On Top of Modem
+🖁
+Clamshell Mobile Phone
+🖂
+Back of Envelope
+🖃
+Stamped Envelope
+🖄
+Envelope with Lightning
+🖅
+Flying Envelope
+🖆
+Pen Over Stamped Envelope
+🖈
+Black Pushpin
+🖉
+Lower Left Pencil
+🖎
+Left Writing Hand
+🖏
+Turned Ok Hand Sign
+🖑
+Reversed Raised Hand with Fingers Splayed
+🖒
+Reversed Thumbs Up Sign
+🖓
+Reversed Thumbs Down Sign
+🖔
+Reversed Victory Hand
+🖗
+White Down Pointing Left Hand Index
+🖘
+Sideways White Left Pointing Index
+🖙
+Sideways White Right Pointing Index
+🖚
+Sideways Black Left Pointing Index
+🖛
+Sideways Black Right Pointing Index
+🖜
+Black Left Pointing Backhand Index
+🖝
+Black Right Pointing Backhand Index
+🖞
+Sideways White Up Pointing Index
+🖟
+Sideways White Down Pointing Index
+🖠
+Sideways Black Up Pointing Index
+🖡
+Sideways Black Down Pointing Index
+🖢
+Black Up Pointing Backhand Index
+🖣
+Black Down Pointing Backhand Index
+🖦
+Keyboard and Mouse
+🖧
+Three Networked Computers
+🖩
+Pocket Calculator
+🖪
+Black Hard Shell Floppy Disk
+🖫
+White Hard Shell Floppy Disk
+🖬
+Soft Shell Floppy Disk
+🖭
+Tape Cartridge
+🖮
+Wired Keyboard
+🖯
+One Button Mouse
+🖰
+Two Button Mouse
+🖳
+Old Personal Computer
+🖴
+Hard Disk
+🖵
+Screen
+🖶
+Printer Icon
+🖷
+Fax Icon
+🖸
+Optical Disc Icon
+🖹
+Document with Text
+🖺
+Document with Text and Picture
+🖻
+Document with Picture
+🖽
+Frame with Tiles
+🖾
+Frame with an X
+🖿
+Black Folder
+🗀
+Folder
+🗁
+Open Folder
+🗅
+Empty Note
+🗆
+Empty Note Page
+🗇
+Empty Note Pad
+🗈
+Note
+🗉
+Note Page
+🗊
+Note Pad
+🗋
+Empty Document
+🗌
+Empty Page
+🗍
+Empty Pages
+🗎
+Document
+🗏
+Page
+🗐
+Pages
+🗔
+Desktop Window
+🗕
+Minimize
+🗖
+Maximize
+🗗
+Overlap
+🗘
+Clockwise Right and Left Semicircle Arrows
+🗙
+Cancellation X
+🗚
+Increase Font Size Symbol
+🗛
+Decrease Font Size Symbol
+🗟
+Page with Circled Text
+🗠
+Stock Chart
+🗢
+Lips
+🗤
+Three Rays Above
+🗥
+Three Rays Below
+🗦
+Three Rays Left
+🗧
+Three Rays Right
+🗩
+Right Speech Bubble
+🗪
+Two Speech Bubbles
+🗫
+Three Speech Bubbles
+🗬
+Left Thought Bubble
+🗭
+Right Thought Bubble
+🗮
+Left Anger Bubble
+🗰
+Mood Bubble
+🗱
+Lightning Mood Bubble
+🗲
+Lightning Mood
+🗴
+Ballot Script X
+🗵
+Ballot Box with Script X
+🗶
+Ballot Bold Script X
+🗷
+Ballot Box with Bold Script X
+🗸
+Light Check Mark
+🗹
+Ballot Box with Bold Check
+🛆
+Triangle with Rounded Corners
+🛇
+Prohibited Sign
+🛈
+Circled Information Source
+🛉
+Boys Symbol
+🛊
+Girls Symbol
+🛦
+Up-Pointing Military Airplane
+🛧
+Up-Pointing Airplane
+🛨
+Up-Pointing Small Airplane
+🛪
+Northeast-Pointing Airplane
+🛱
+Oncoming Fire Engine
+🛲
+Diesel Locomotive
+more:
+🙐🙑🙒🙓🙔🙕🙖🙗🙘🙙🙚🙛🙜🙝🙞🙟🙠🙡🙢🙣🙤🙵🙥🙦🙧🙨🙩🙪🙫🙬🙭🙮🙯🙰🙱🙲🙳🙴🙶🙷🙸🙹🙺🙻🙼🙽🙾🙿
